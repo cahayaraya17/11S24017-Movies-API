@@ -272,7 +272,7 @@
   "variable": [
     {
       "key": "base_url",
-      "value": ""
+      "value": "https://ca47426e6e4ad5ec9048.free.beeceptor.com/api"
     },
     {
       "key": "movie_id",
